@@ -7,7 +7,7 @@ We are collecting information about usage of our apps (events). We don't collect
 We include 3rd party components like Unity Analytics, Unity Ads and Yandex AppMetrica to our apps. They are used to collect user events inside the apps and to provide ads.
 
 ## How do we store it
-All collected information is stored by analytics service prodires in the USA and is accessed via secure connections.
+All collected information is stored by analytics services in the USA and is accessed via secure connections.
 
 ## How do we share it
 We do not. We do not give access to our information to the third parties, we never link our information to any other databases.
